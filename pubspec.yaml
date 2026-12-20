@@ -1,0 +1,29 @@
+name: desa_wisata_indonesia
+description: "Katalog desa wisata Indonesia dengan pencarian, favorit, dan catatan lokal."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  crypto: ^3.0.8
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.4
+  provider: ^6.1.6
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - images/placeholder_image.png
+    - images/logo_desa_wisata.png
+    - images/villages/
